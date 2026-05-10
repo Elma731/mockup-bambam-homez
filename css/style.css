@@ -113,7 +113,7 @@ p {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: #00B4D8;
+  background: #E8F4F8;
   border: none;
   color: #081820;
   font-size: 1.1rem;
@@ -126,7 +126,7 @@ p {
   transform: translateY(20px);
   transition: opacity 0.4s, transform 0.4s, background 0.3s;
   pointer-events: none;
-  box-shadow: 0 8px 24px rgba(0, 180, 216, 0.25);
+  /*box-shadow: 0 8px 24px rgba(0, 180, 216, 0.25);*/
 }
 
 .scroll-top.visible {
@@ -1453,7 +1453,8 @@ p {
   .services-card { max-width: 100%; }
 
   .testimonials { padding: 70px 24px; }
-  .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr 1fr; }
+  .testimonial-card { padding: 20px; }
 
   .cta-section { padding: 80px 24px; }
 
