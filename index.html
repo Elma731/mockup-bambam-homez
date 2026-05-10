@@ -7,7 +7,7 @@
   <meta name="description" content="BamBam Homez — luxury and affordable real estate in Abuja and Lagos. Property sales, short-let management and joint ventures." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -28,7 +28,7 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#properties">Properties</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#residences">Residences</a></li>
+      <li><a href="#services">Services</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a href="#contact" class="btn-enquire">Enquire</a>
@@ -37,246 +37,371 @@
     </button>
   </nav>
 
-  <!-- Mobile Menu Overlay -->
+  <!-- Mobile Menu -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <button class="mobile-close" id="mobileClose" aria-label="Close menu">&#10005;</button>
     <ul>
       <li><a href="#properties" class="mobile-link">Properties</a></li>
       <li><a href="#about" class="mobile-link">About</a></li>
-      <li><a href="#residences" class="mobile-link">Residences</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
       <li><a href="#contact" class="mobile-link">Contact</a></li>
     </ul>
   </div>
 
   <!-- ═══ SECTION 1: HERO ═══ -->
   <section class="hero" id="hero">
-    <div class="hero-panels">
-      <div class="hero-panel hero-panel--left">
-        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800" alt="Dark luxury interior" loading="eager" />
-      </div>
-      <div class="hero-panel hero-panel--center">
-        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800" alt="Moody luxury interior" loading="eager" />
-      </div>
-      <div class="hero-panel hero-panel--right">
-        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800" alt="Editorial interior shot" loading="eager" />
-      </div>
+    <div class="hero-bg">
+      <img src="assets/category-apartment.jpg" alt="Atmospheric background" loading="eager" />
+      <div class="hero-bg-overlay"></div>
     </div>
 
-    <div class="hero-heading">
-      <h1>BAMBAM<br>HOMEZ</h1>
-      <p class="hero-subtext">Discover premium and affordable properties for sale and short-let across Abuja and Lagos.</p>
-    </div>
-
-    <div class="hero-bottom">
-      <div class="hero-label">
-        <span>Luxury &amp; Affordable Real Estate &nbsp;&middot;&nbsp; Abuja &amp; Lagos</span>
+    <div class="hero-content" id="heroContent">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Luxury &amp; Affordable Real Estate</span>
       </div>
-      <div class="hero-scroll-wrap">
-        <div class="hero-gold-line"></div>
-        <span class="scroll-label">SCROLL</span>
-        <div class="scroll-indicator">
-          <div class="scroll-line"></div>
+
+      <h1 class="hero-heading">Find Your Perfect<br><em>Property in Abuja.</em></h1>
+
+      <p class="hero-sub">From luxury developments to affordable investments — BamBam Homez connects you to verified properties across Abuja and Lagos.</p>
+
+      <div class="hero-buttons">
+        <a href="#properties" class="btn-primary">Explore Properties</a>
+        <a href="#contact" class="btn-ghost">Book Consultation</a>
+      </div>
+
+      <div class="hero-cards">
+        <div class="hero-card hero-card--left">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400" alt="Karsana Residence" loading="lazy" />
+          </div>
+          <span class="card-tag card-tag--sale">For Sale</span>
+          <h4 class="card-name">Karsana Residence</h4>
+          <p class="card-location">Karsana, Abuja</p>
+          <p class="card-price">&#8358;45,000,000</p>
+          <p class="card-features">3 Beds &nbsp;&middot;&nbsp; 2 Baths &nbsp;&middot;&nbsp; 120sqm</p>
+        </div>
+
+        <div class="hero-card hero-card--center">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400" alt="Guzape Premium Villa" loading="lazy" />
+          </div>
+          <span class="card-tag card-tag--sale">For Sale</span>
+          <h4 class="card-name">Guzape Premium Villa</h4>
+          <p class="card-location">Guzape, Abuja</p>
+          <p class="card-price">&#8358;85,000,000</p>
+          <p class="card-features">4 Beds &nbsp;&middot;&nbsp; 3 Baths &nbsp;&middot;&nbsp; 200sqm</p>
+        </div>
+
+        <div class="hero-card hero-card--right">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400" alt="Lagos Prime Apartment" loading="lazy" />
+          </div>
+          <span class="card-tag card-tag--shortlet">Short-Let</span>
+          <h4 class="card-name">Lagos Prime Apartment</h4>
+          <p class="card-location">Victoria Island, Lagos</p>
+          <p class="card-price">&#8358;250,000/night</p>
+          <p class="card-features">2 Beds &nbsp;&middot;&nbsp; 1 Bath &nbsp;&middot;&nbsp; 85sqm</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ SECTION 2: VISION SPLIT ═══ -->
-  <section class="vision" id="about">
-    <div class="vision-image">
-      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="Luxury interior living" loading="lazy" />
+  <!-- ═══ SECTION 2: STATS BAND ═══ -->
+  <!--<section class="stats-band">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number" data-target="500" data-suffix="+">0</span>
+        <span class="stat-label">Properties Listed</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-prefix="&#8358;" data-target="2" data-suffix="B+">0</span>
+        <span class="stat-label">Properties Sold</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="200" data-suffix="+">0</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="10" data-suffix="+">0</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
     </div>
-    <div class="vision-content">
-      <span class="section-label">A VISION OF</span>
-      <h2>INSPIRED<br><em>LIVING</em></h2>
-      <div class="gold-divider"></div>
-      <p>We believe everyone deserves access to quality property — whether luxury or affordable. From joint ventures to installment sales and short-let management, BamBam Homez makes real estate work for you in Abuja and Lagos.</p>
-      <a href="#contact" class="btn-outline">Book a Visit</a>
-    </div>
-  </section>
+  </section>--!>
 
-  <!-- ═══ SECTION 3: FEATURES OVERLAY ═══ -->
-  <section class="features" id="residences">
-    <div class="features-bg">
-      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600" alt="Architectural luxury detail" loading="lazy" />
-      <div class="features-overlay"></div>
-    </div>
+  <!-- ═══ SECTION 3: FEATURED ═══ -->
+  <section class="featured" id="properties">
+    <div class="featured-inner">
 
-    <div class="features-inner">
-      <div class="feature-card" data-delay="0">
-        <span class="feature-num">(1)</span>
-        <h3>Holistic<br>Well-Being</h3>
-        <p>Spaces designed to nurture the mind, body and soul.</p>
-      </div>
-      <div class="feature-card" data-delay="100">
-        <span class="feature-num">(2)</span>
-        <h3>Discretion &amp;<br>Exclusivity</h3>
-        <p>Privacy and personal growth at the forefront.</p>
-      </div>
-      <div class="feature-card" data-delay="200">
-        <span class="feature-num">(3)</span>
-        <h3>Cultural<br>Enrichment</h3>
-        <p>Celebrate local artistry, history and traditions.</p>
-      </div>
-      <div class="feature-card" data-delay="300">
-        <span class="feature-num">(4)</span>
-        <h3>Community &amp;<br>Connection</h3>
-        <p>A welcoming environment that fosters relationships.</p>
-      </div>
-      <div class="feature-card" data-delay="400">
-        <span class="feature-num">(5)</span>
-        <h3>Sustainable<br>Elegance</h3>
-        <p>Luxury that respects our environment.</p>
-      </div>
-    </div>
-
-    <div class="features-side-text">
-      <p>Our mission is to immerse you in a lifestyle that balances refined aesthetics, architectural excellence and a profound sense of community.</p>
-    </div>
-  </section>
-
-  <!-- ═══ SECTION 4: WELLNESS AMENITIES ═══ -->
-  <section class="wellness">
-    <div class="wellness-content">
-      <h2>WELLNESS-<br>CENTERED<br><em class="gold-italic">AMENITIES</em></h2>
-      <p>From private fitness studios to curated wellness experiences, our amenities are designed to enhance your well-being and foster a sense of harmony.</p>
-      <a href="#properties" class="btn-outline">Learn More</a>
-    </div>
-    <div class="wellness-images">
-      <div class="wellness-bg">
-        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200" alt="Modern architecture" loading="lazy" />
-      </div>
-      <div class="wellness-main">
-        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800" alt="Fitness studio" loading="lazy" />
-      </div>
-      <div class="wellness-secondary">
-        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600" alt="Wellness pool" loading="lazy" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ SECTION 5: PROPERTY LISTINGS ═══ -->
-  <section class="properties" id="properties">
-    <div class="properties-header">
-      <span class="section-label">OUR RESIDENCES</span>
-      <h2>Available Properties</h2>
-      <div class="gold-divider"></div>
-    </div>
-
-    <div class="properties-grid">
-
-      <article class="property-card" data-delay="0">
-        <div class="property-img-wrap">
-          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800" alt="The Karsana Residence" loading="lazy" />
+      <div class="featured-text reveal-block">
+        <div class="label-pill">
+          <span class="pill-dot"></span>
+          <span class="pill-text">Our Properties</span>
         </div>
-        <div class="property-info">
-          <span class="property-type">Apartment</span>
-          <h3 class="property-name">The Karsana Residence</h3>
-          <p class="property-location">Karsana, Abuja</p>
-          <div class="property-divider"></div>
-          <div class="property-bottom">
-            <span class="property-price"><em>Contact for Pricing</em></span>
-            <a href="#contact" class="property-link">VIEW &#8594;</a>
+        <h2>Premium Properties<br>Across Abuja<br><em>&amp; Lagos.</em></h2>
+        <p>From luxury villas in Guzape to affordable apartments in Karsana — BamBam Homez offers verified properties with flexible installment payment plans.</p>
+        <ul class="feature-bullets">
+          <li><span class="bullet-dot"></span>Verified property listings</li>
+          <li><span class="bullet-dot"></span>Flexible installment plans</li>
+          <li><span class="bullet-dot"></span>Expert investment guidance</li>
+        </ul>
+        <a href="#contact" class="btn-primary">View Properties</a>
+      </div>
+
+      <div class="featured-card-wrap reveal-block" data-delay="150">
+        <div class="portal-card">
+          <div class="portal-header">
+            <span class="portal-title">All Properties</span>
+            <a href="#contact" class="portal-view-all">View All</a>
+          </div>
+          <div class="portal-filters">
+            <button class="filter-tab active">All</button>
+            <button class="filter-tab">For Sale</button>
+            <button class="filter-tab">For Rent</button>
+            <button class="filter-tab">Short-Let</button>
+          </div>
+          <div class="portal-list">
+            <div class="portal-item">
+              <div class="portal-thumb">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=120" alt="Karsana Residence" loading="lazy" />
+              </div>
+              <div class="portal-details">
+                <span class="portal-prop-name">Karsana Residence</span>
+                <span class="portal-prop-loc">Karsana, Abuja &nbsp;&middot;&nbsp; 3 Beds</span>
+              </div>
+              <span class="portal-prop-price">&#8358;45M</span>
+            </div>
+            <div class="portal-item">
+              <div class="portal-thumb">
+                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=120" alt="Guzape Villa" loading="lazy" />
+              </div>
+              <div class="portal-details">
+                <span class="portal-prop-name">Guzape Villa</span>
+                <span class="portal-prop-loc">Guzape, Abuja &nbsp;&middot;&nbsp; 4 Beds</span>
+              </div>
+              <span class="portal-prop-price">&#8358;85M</span>
+            </div>
+            <div class="portal-item">
+              <div class="portal-thumb">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=120" alt="Lagos Apartment" loading="lazy" />
+              </div>
+              <div class="portal-details">
+                <span class="portal-prop-name">Lagos Apartment</span>
+                <span class="portal-prop-loc">V/Island, Lagos &nbsp;&middot;&nbsp; 2 Beds</span>
+              </div>
+              <span class="portal-prop-price">&#8358;250k/night</span>
+            </div>
+          </div>
+          <div class="portal-progress-wrap">
+            <span class="portal-progress-label">3 of 12 properties shown</span>
+            <div class="portal-progress-track">
+              <div class="portal-progress-bar" data-width="25"></div>
+            </div>
           </div>
         </div>
-      </article>
-
-      <article class="property-card" data-delay="150">
-        <div class="property-img-wrap">
-          <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=800" alt="Guzape Premium Villa" loading="lazy" />
-        </div>
-        <div class="property-info">
-          <span class="property-type">Duplex</span>
-          <h3 class="property-name">Guzape Premium Villa</h3>
-          <p class="property-location">Guzape, Abuja</p>
-          <div class="property-divider"></div>
-          <div class="property-bottom">
-            <span class="property-price"><em>Contact for Pricing</em></span>
-            <a href="#contact" class="property-link">VIEW &#8594;</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="property-card" data-delay="300">
-        <div class="property-img-wrap">
-          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800" alt="The Almond Green Residences" loading="lazy" />
-        </div>
-        <div class="property-info">
-          <span class="property-type">Villa</span>
-          <h3 class="property-name">The Almond Green Residences</h3>
-          <p class="property-location">Prime District, Lagos</p>
-          <div class="property-divider"></div>
-          <div class="property-bottom">
-            <span class="property-price"><em>Contact for Pricing</em></span>
-            <a href="#contact" class="property-link">VIEW &#8594;</a>
-          </div>
-        </div>
-      </article>
+      </div>
 
     </div>
   </section>
 
-  <!-- ═══ SECTION 6: QUOTE ═══ -->
-  <section class="quote-section">
-    <div class="quote-line-top"></div>
-    <blockquote>
-      <em>&#8220;Where architecture meets aspiration crafting homes that transcend the ordinary.&#8221;</em>
-    </blockquote>
-    <div class="quote-line-bottom"></div>
-    <p class="quote-sub">BAMBAM HOMEZ &nbsp;&middot;&nbsp; ABUJA &amp; LAGOS</p>
+  <!-- ═══ SECTION 4: SERVICES ═══ -->
+  <section class="services" id="services">
+    <div class="services-inner">
+
+      <div class="services-card-wrap reveal-block">
+        <div class="services-card">
+          <div class="services-card-header">Our Services</div>
+          <div class="service-item">
+            <div class="service-icon">&#127968;</div>
+            <div class="service-body">
+              <span class="service-name">Property Sales</span>
+              <span class="service-desc">Luxury and affordable properties across Abuja and Lagos</span>
+              <div class="progress-track">
+                <div class="progress-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">&#128273;</div>
+            <div class="service-body">
+              <span class="service-name">Short-Let Management</span>
+              <span class="service-desc">Professional management of your short-let properties</span>
+              <div class="progress-track">
+                <div class="progress-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">&#129309;</div>
+            <div class="service-body">
+              <span class="service-name">Joint Ventures</span>
+              <span class="service-desc">Partner with us on high-yield real estate investments</span>
+              <div class="progress-track">
+                <div class="progress-fill" data-width="60"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-text reveal-block" data-delay="150">
+        <div class="label-pill">
+          <span class="pill-dot"></span>
+          <span class="pill-text">Our Services</span>
+        </div>
+        <h2>We Make Real<br>Estate Work<br><em>For You.</em></h2>
+        <p>Whether you're buying, investing or looking for short-let management, BamBam Homez delivers results with transparency and expertise.</p>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 5: TESTIMONIALS ═══ -->
+  <section class="testimonials" id="about">
+    <div class="testimonials-inner">
+      <div class="testimonials-header reveal-block">
+        <div class="label-pill">
+          <span class="pill-dot"></span>
+          <span class="pill-text">What Clients Say</span>
+        </div>
+        <h2>Trusted by Investors<br><em>Across Nigeria</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal-block" data-delay="0">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">&#8220;BamBam Homez helped me find my dream home in Karsana within two weeks. The process was smooth and completely transparent.&#8221;</p>
+          <div class="client">
+            <span class="client-name">Adaeze O.</span>
+            <span class="client-loc">Karsana, Abuja</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal-block" data-delay="120">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">&#8220;I invested in one of their Guzape properties on an installment plan and it was the best financial decision I&#8217;ve made.&#8221;</p>
+          <div class="client">
+            <span class="client-name">Emeka N.</span>
+            <span class="client-loc">Investor, Lagos</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal-block" data-delay="240">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">&#8220;Their short-let management service has been excellent. My property is always occupied and payments are always on time.&#8221;</p>
+          <div class="client">
+            <span class="client-name">Bola T.</span>
+            <span class="client-loc">Property Owner, Abuja</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SECTION 6: CTA ═══ -->
+  <section class="cta-section">
+    <div class="cta-glow"></div>
+    <div class="cta-content reveal-block">
+      <div class="label-pill">
+        <span class="pill-dot"></span>
+        <span class="pill-text">Get Started</span>
+      </div>
+      <h2>Ready to Find Your<br><em>Perfect Property?</em></h2>
+      <p class="cta-sub">Join hundreds of satisfied clients who found their dream property with BamBam Homez.</p>
+      <div class="cta-buttons">
+        <a href="#properties" class="btn-primary">Explore Properties</a>
+        <a href="#contact" class="btn-outline-orange">Contact Us</a>
+      </div>
+      <p class="cta-small">CAC Registered &nbsp;&middot;&nbsp; RC: 8721399 &nbsp;&middot;&nbsp; Abuja &amp; Lagos</p>
+    </div>
   </section>
 
   <!-- ═══ SECTION 7: CONTACT ═══ -->
   <section class="contact" id="contact">
-    <div class="contact-image">
-      <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200" alt="Luxury residence entrance" loading="lazy" />
-    </div>
-    <div class="contact-content">
-      <span class="section-label">GET IN TOUCH</span>
-      <h2>Begin Your<br><em>Journey Home</em></h2>
-      <p class="contact-body">Our team is ready to guide you through every step of finding your perfect residence in Abuja.</p>
-      <form class="contact-form" id="contactForm" novalidate>
-        <div class="form-field">
-          <input type="text" name="name" placeholder="Full Name" autocomplete="name" />
+    <div class="contact-inner">
+      <div class="contact-text reveal-block">
+        <div class="label-pill">
+          <span class="pill-dot"></span>
+          <span class="pill-text">Get in Touch</span>
         </div>
-        <div class="form-field">
-          <input type="email" name="email" placeholder="Email Address" autocomplete="email" />
-        </div>
-        <div class="form-field">
-          <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" />
-        </div>
-        <div class="form-field">
-          <textarea name="message" placeholder="Message" rows="3"></textarea>
-        </div>
-        <button type="submit" class="btn-submit">Send Enquiry</button>
-      </form>
+        <h2>Begin Your<br><em>Journey Home</em></h2>
+        <p>Our team is ready to guide you through every step of finding your perfect property in Abuja or Lagos.</p>
+      </div>
+      <div class="contact-form-wrap reveal-block" data-delay="150">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <input type="text" name="name" placeholder="Full Name" autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <input type="email" name="email" placeholder="Email Address" autocomplete="email" />
+          </div>
+          <div class="form-field">
+            <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" />
+          </div>
+          <div class="form-field">
+            <textarea name="message" placeholder="Message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Enquiry</button>
+        </form>
+      </div>
     </div>
   </section>
 
   <!-- ═══ FOOTER ═══ -->
   <footer class="footer">
     <div class="footer-grid">
+
       <div class="footer-brand">
         <div class="footer-logo">
           <span class="logo-prime">BAMBAM</span>
           <span class="logo-realty">HOMEZ</span>
         </div>
-        <p class="footer-tagline">Luxury &amp; Affordable Real Estate &nbsp;&middot;&nbsp; Abuja &amp; Lagos</p>
+        <p class="footer-tagline">Luxury &amp; Affordable Real Estate<br>&nbsp;&middot;&nbsp; Abuja &amp; Lagos</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="#properties">Properties</a>
-        <a href="#about">About</a>
-        <a href="#residences">Residences</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="footer-contact-info">
-        <p>info@bambamhomez.ng</p>
-        <p>+234 000 000 0000</p>
-        <p>Abuja, FCT, Nigeria</p>
+
+      <div class="footer-col">
+        <h5>Properties</h5>
+        <a href="#">Buy in Abuja</a>
+        <a href="#">Rent in Abuja</a>
+        <a href="#">Short-Let</a>
+        <a href="#">Lagos Properties</a>
+        <a href="#">Joint Ventures</a>
+        <a href="#">New Developments</a>
       </div>
+
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#about">Testimonials</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#">List Your Property</a>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:info@bambamhomez.ng">info@bambamhomez.ng</a>
+        <a href="tel:+2340000000000">+234 000 000 0000</a>
+        <span>Abuja, FCT, Nigeria</span>
+        <span>&amp; Lagos, Nigeria</span>
+        <span>CAC Reg: RC 8721399</span>
+      </div>
+
     </div>
     <div class="footer-bottom">
-      <span>&#169; 2026 BamBam Homez. All rights reserved.</span>
+      <span>&#169; 2026 BamBam Homez Limited. All rights reserved.</span>
       <span>Privacy Policy &nbsp;&middot;&nbsp; Terms</span>
     </div>
   </footer>
